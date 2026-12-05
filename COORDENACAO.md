@@ -25,3 +25,8 @@ Duas conversas do Claude trabalham ao mesmo tempo na mesma conta Amazon (AUREEVO
 - 05:00Z: lote21_f4 (fixrows2 aplicado em todas as linhas antes de enviar = bem menos erros; fazer isso nos próximos), correções g_lote18/19/20, g_fx15 enviadas. Lote 22 (A, /home/claude/uk22) em conversão. Próximo prefixo: Z. Dica: após pipe.sh, rodar fixrows2.py com TODOS os SKUs antes de subir.
 - 05:40Z: ATENÇÃO deduplicação: usar também os IDs dos nomes de arquivo em img/uk (/home/claude/used_all.json já inclui). Lote 23 = prefixo Z (meus 10 arquivos Z novos; os outros Z são de lote antigo, não apagar). Prefixos Z,Y,X,Q,P,T,U,V,O,N já usados por lotes antigos; livres: R, S, W (e combinações de 2 letras, ex. AA, AB).
 - 05:45Z: lote22_f4 enviado; lote 23 (Z, 10 itens, /home/claude/uk23) em conversão. Próximo prefixo: S. Candidatos restantes não usados: uk23/cand.pkl (~120), uk21 (~240), uk15/uk16 (muitos com fotos ruins).
+
+## UK 06:25Z
+- lote23_f4 (Z, 10) enviado com fixrows2; fx22 (dispenser unit_count=Count) enviado.
+- Lote 24 = prefixo **S** (11 produtos, uk_nonamazon24.xlsx) enviado como não-Amazon. Próximos UK: W, depois AA/AB.
+- Atenção: letras I, J, K, L, M também já existem em img/uk — não usar.
