@@ -61,3 +61,4 @@ Duas conversas do Claude trabalham ao mesmo tempo na mesma conta Amazon (AUREEVO
 
 - Lote 31 = prefixo **AF** (37 produtos Pet/Sports/Automotive, uk_nonamazon31.xlsx) enviado como não-Amazon em 05/12. Próximo prefixo UK: AG.
 - Lote 32 = prefixo **AG** (16 produtos bolsas/escritório/têxteis, uk_nonamazon32.xlsx). Próximo: AH.
+- Lote 33 = prefixo **AH** (24 produtos New Listed casa/pet/esporte/auto, uk_nonamazon33.xlsx). Próximo: AI.
