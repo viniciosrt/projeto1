@@ -51,3 +51,8 @@ Duas conversas do Claude trabalham ao mesmo tempo na mesma conta Amazon (AUREEVO
 - FastMoss pediu CAPTCHA (verificação "select in order") depois de ~100 páginas de detalhe buscadas em sequência pela conversa UK (galerias de fotos). Não resolver captcha; aguardar o usuário. Evitar rajadas de fetch em /e-commerce/detail.
 - Lote 26 = prefixo **AA** (3 produtos) enviado como não-Amazon (~10:45Z). Próximo prefixo UK: AB.
 - Galerias: /e-commerce/detail/<pid> via fetch traz até 5 fotos no HTML; lote 0 (50 pids) baixado em uk_gal26_0.json; lotes 1-2 (/home/claude/uk26/b1.json, b2.json) pendentes — fazer devagar (1 a cada ~10 s) para não disparar captcha.
+
+## UK 11:00Z
+- Nova exportação FastMoss UK filtrada (Home Supplies, Kitchenware, Home Improvement, Tools & Hardware, Textiles, Furniture; 28 dias; 3000 linhas) → /home/claude/uk27/exp.xlsx. Pool filtrado 484, todas as imagens baixadas (raw/).
+- Lote 27 = prefixo **AB** (33) e lote 28 = prefixo **AC** (39) enviados como não-Amazon. Próximo prefixo UK: AD.
+- NÃO abrir páginas /e-commerce/detail em sequência (gera captcha); só baixar imagens da coluna Product Image.
