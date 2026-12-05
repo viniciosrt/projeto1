@@ -56,3 +56,4 @@ Duas conversas do Claude trabalham ao mesmo tempo na mesma conta Amazon (AUREEVO
 - Nova exportação FastMoss UK filtrada (Home Supplies, Kitchenware, Home Improvement, Tools & Hardware, Textiles, Furniture; 28 dias; 3000 linhas) → /home/claude/uk27/exp.xlsx. Pool filtrado 484, todas as imagens baixadas (raw/).
 - Lote 27 = prefixo **AB** (33) e lote 28 = prefixo **AC** (39) enviados como não-Amazon. Próximo prefixo UK: AD.
 - NÃO abrir páginas /e-commerce/detail em sequência (gera captcha); só baixar imagens da coluna Product Image.
+- 11:10Z: lote 29 = prefixo **AD** (58, export New Listed filtrado /home/claude/uk29). Rascunhos 26 e 27 corrigidos e enviados (27: 28/33 prontos). Próximo prefixo UK: AE.
