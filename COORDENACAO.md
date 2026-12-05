@@ -35,3 +35,9 @@ Duas conversas do Claude trabalham ao mesmo tempo na mesma conta Amazon (AUREEVO
 - Chrome desconectou (nenhum navegador conectado). Arquivos PRONTOS para subir quando voltar (/home/claude):
   lote24_f4.xlsm (11 SKUs S, já com pipe+fixrows2), fx23.xlsm (Z78854455 unit_count 2 count; Z37031303 2.74 meter), fx22b.xlsm (dispenser unit_count type 'count' minúsculo).
 - lote23_f4 = 8/10; fx22 = 0/1 (tipo 'Count' maiúsculo rejeitado).
+
+## UK 08:00Z
+- Chrome voltou (novo tab group; aba Seller Central agora 4466401; janela menor 929x827 — coordenadas mudaram, usar screenshots).
+- Enviados: lote24_f4 (10 prontos/1 erro música=TOYS), fx23, fx22b (pronto).
+- Lote 25 = prefixo **W** (8 produtos, uk_nonamazon25.xlsx, imagens de raw antigos uk18-22) enviado como não-Amazon.
+- A ponte do dispositivo (device_bash/Downloads) está OFFLINE: sem ela não dá para checar o lock nem baixar rascunhos/summaries. Próximos prefixos: AA, AB.
