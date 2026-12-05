@@ -1,0 +1,19 @@
+# Coordenação entre as conversas Amazon UK e Amazon US
+
+Duas conversas do Claude trabalham ao mesmo tempo na mesma conta Amazon (AUREEVO LLC). Para não atrapalharem uma à outra, cada uma segue estas regras.
+
+| Recurso | Conversa UK | Conversa US |
+|---|---|---|
+| Seller Central | `sellercentral.amazon.co.uk`, sempre com `?mons_sel_mkid=A1F83G8C2ARO7P` na URL | `sellercentral.amazon.com`, sempre com `?mons_sel_mkid=ATVPDKIKX0DER` na URL |
+| Seletor de país do Seller Central | nunca trocar para US | nunca trocar para UK |
+| Imagens no GitHub (branch `amazon-imagens`) | só `img/uk/` | só `img/us/` |
+| SKUs | `AUR-UK-...` | `AUR-US-...` |
+| Arquivos na pasta Downloads | começam com `uk` ou `lote` | começam com `us` |
+
+## Regras comuns
+1. Antes de todo `git push`, rodar `git pull --rebase origin amazon-imagens`.
+2. FastMoss (créditos e captcha compartilhados):
+   - Antes de exportar ou baixar imagens, verificar se existe `Downloads/_fastmoss_em_uso_*.txt`. Se existir e tiver menos de 10 minutos, esperar.
+   - Ao começar, criar `_fastmoss_em_uso_UK.txt` (ou `_US`). Ao terminar, apagar o arquivo, ou esvaziá-lo se não tiver permissão para apagar.
+3. Antes de enviar uma planilha, conferir no topo da página do Seller Central que o país mostrado é o certo.
+4. Nunca fechar, recarregar ou usar abas que a outra conversa abriu: cada uma usa só as próprias abas.
