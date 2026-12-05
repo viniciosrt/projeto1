@@ -17,3 +17,7 @@ Duas conversas do Claude trabalham ao mesmo tempo na mesma conta Amazon (AUREEVO
    - Ao começar, criar `_fastmoss_em_uso_UK.txt` (ou `_US`). Ao terminar, apagar o arquivo, ou esvaziá-lo se não tiver permissão para apagar.
 3. Antes de enviar uma planilha, conferir no topo da página do Seller Central que o país mostrado é o certo.
 4. Nunca fechar, recarregar ou usar abas que a outra conversa abriu: cada uma usa só as próprias abas.
+
+## Notas UK (madrugada 05/12)
+- Lotes 18 (E), 19 (D), 20 (C) enviados como não-Amazon; próximos prefixos livres: B, A, Z, Y...
+- Imagens do s.500fd.com: em aba nova do Browser 1 o download automático foi bloqueado; baixar pela aba própria do FastMoss (com lock) funciona.
