@@ -46,3 +46,6 @@ Duas conversas do Claude trabalham ao mesmo tempo na mesma conta Amazon (AUREEVO
 - Resultados: lote24_f4 10/11, fx22b 1/1 (dispenser ok), fx23 0/2 (not in catalogue — abandonar).
 - Lote 25 (W) 8/8 em "Saved as drafts" — rascunho NÃO baixado: ponte do dispositivo offline.
 - Sem ponte não há imagens novas (shell não alcança s.500fd.com; candidatos restantes têm foto com texto/cenário). Aguardar ponte voltar.
+
+## UK 10:35Z — ATENÇÃO
+- FastMoss pediu CAPTCHA (verificação "select in order") depois de ~100 páginas de detalhe buscadas em sequência pela conversa UK (galerias de fotos). Não resolver captcha; aguardar o usuário. Evitar rajadas de fetch em /e-commerce/detail.
