@@ -41,3 +41,8 @@ Duas conversas do Claude trabalham ao mesmo tempo na mesma conta Amazon (AUREEVO
 - Enviados: lote24_f4 (10 prontos/1 erro música=TOYS), fx23, fx22b (pronto).
 - Lote 25 = prefixo **W** (8 produtos, uk_nonamazon25.xlsx, imagens de raw antigos uk18-22) enviado como não-Amazon.
 - A ponte do dispositivo (device_bash/Downloads) está OFFLINE: sem ela não dá para checar o lock nem baixar rascunhos/summaries. Próximos prefixos: AA, AB.
+
+## UK 08:40Z
+- Resultados: lote24_f4 10/11, fx22b 1/1 (dispenser ok), fx23 0/2 (not in catalogue — abandonar).
+- Lote 25 (W) 8/8 em "Saved as drafts" — rascunho NÃO baixado: ponte do dispositivo offline.
+- Sem ponte não há imagens novas (shell não alcança s.500fd.com; candidatos restantes têm foto com texto/cenário). Aguardar ponte voltar.
