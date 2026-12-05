@@ -30,3 +30,8 @@ Duas conversas do Claude trabalham ao mesmo tempo na mesma conta Amazon (AUREEVO
 - lote23_f4 (Z, 10) enviado com fixrows2; fx22 (dispenser unit_count=Count) enviado.
 - Lote 24 = prefixo **S** (11 produtos, uk_nonamazon24.xlsx) enviado como não-Amazon. Próximos UK: W, depois AA/AB.
 - Atenção: letras I, J, K, L, M também já existem em img/uk — não usar.
+
+## UK 07:05Z
+- Chrome desconectou (nenhum navegador conectado). Arquivos PRONTOS para subir quando voltar (/home/claude):
+  lote24_f4.xlsm (11 SKUs S, já com pipe+fixrows2), fx23.xlsm (Z78854455 unit_count 2 count; Z37031303 2.74 meter), fx22b.xlsm (dispenser unit_count type 'count' minúsculo).
+- lote23_f4 = 8/10; fx22 = 0/1 (tipo 'Count' maiúsculo rejeitado).
